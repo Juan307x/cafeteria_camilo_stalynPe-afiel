@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>API Cafetería IES</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-shell">
+    <header class="topbar">
+
+      <!-- 🔙 BOTÓN ATRÁS AÑADIDO -->
+      <button onclick="goBack()" class="secondary small">⬅</button>
+
+      <div class="logo">Cafetería IES</div>
+
+      <div class="topbar-right">
+        <span id="user-info"></span>
+        <button id="btn-admin-toggle" class="secondary small">Vista Admin</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <div id="app"></div>
+    </main>
+
+    <footer class="footer">
+      <small>Proyecto API Cafetería · Prototipo Frontend</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
